@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CBSE Class 12 Result 2026</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f5f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    h2 {
+      color: #0b4ea2;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      background: #0b4ea2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    #result {
+      display: none;
+      margin-top: 20px;
+      font-size: 22px;
+      color: #d40000;
+      font-weight: bold;
+    }
+
+    #laugh {
+      display: none;
+      margin-top: 10px;
+      color: green;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>CBSE Class 12 Result 2026</h2>
+
+    <input type="text" placeholder="Enter Roll Number" />
+    <input type="text" placeholder="School Number" />
+    <button onclick="showPrank()">Submit</button>
+
+    <div id="result">😂 PRANK HO GAYA 😂</div>
+    <div id="laugh">No result here!</div>
+  </div>
+
+  <script>
+    function showPrank() {
+      document.getElementById('result').style.display = 'block';
+      document.getElementById('laugh').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
